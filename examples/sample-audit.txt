@@ -1,0 +1,25 @@
+Operation Iron Forge | tests\fixtures\normal.txt (utf-8)
+4 records | 4 engine records | 2 explicitly marked errors | 0 unparsed | 3 groups
+4 recognized | 4 engine-source | 0 game-date
+Inferred categories by occurrence
+  script = 2
+  localisation = 1
+  missing_asset = 1
+
+2 occurrence(s) | engine_record | declared severity = error | inferred category = script
+Engine source = effect.cpp:214
+Content reference = common/ideas/forge_demo.txt:18
+Log line 1
+[09:10:11][1936.01.01.12][effect.cpp:214]: Error: Unknown effect forge_demo in file: common/ideas/forge_demo.txt line: 18
+Log line 3
+[09:11:15][1937.03.01.09][effect.cpp:214]: Error: Unknown effect forge_demo in file: common/ideas/forge_demo.txt line: 18
+
+1 occurrence(s) | engine_record | declared severity = warning | inferred category = localisation
+Engine source = localize.cpp:31
+Log line 2
+[09:10:12][W][localize.cpp:31]: Missing localisation key FORGE_SAMPLE
+
+1 occurrence(s) | engine_record | declared severity = unspecified | inferred category = missing_asset
+Engine source = gfx.cpp:42
+Log line 4
+[09:11:16][gfx.cpp:42]: Could not find texture forge_sample.dds

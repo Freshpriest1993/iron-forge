@@ -1,0 +1,9 @@
+orphaned text before the first header
+[10:20:30][E][parser.cpp:88]: Unexpected token
+    while reading file: "events/forge demo.txt" line: 7
+
+    expected closing brace
+[25:99:99][parser.cpp:88]: malformed clock
+[10:21:01][no_game_date][database.cpp:9]: Database diagnostic without declared severity
+[broken header
+    preserved continuation

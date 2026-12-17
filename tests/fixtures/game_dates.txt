@@ -1,0 +1,8 @@
+[01:02:03][no_game_date]: Error: "Unexpected token: sample_widget, near line: 7" in file: "common/scripted_guis/demo panel.txt" near line: 7
+[01:02:04][no_game_date]: Error: "Unexpected token: sample_widget, near line: 19" in file: "common/scripted_guis/demo panel.txt" near line: 19
+[01:02:05][2042.03.11.06]: Error: "Unexpected token: sample_widget, near line: 7" in file: "common/scripted_guis/demo panel.txt" near line: 7
+[01:02:06][no_game_date]: Error: "Unexpected token: demo_field, near line: 2" in file: "demo package.mod" near line: 2
+[01:02:07][no_game_date]: Detected localization key collisions in the demo translation
+[01:02:08][2042.03.11.06]: Attempting to set capital state #912 for Demo, they dont own it!
+[01:02:09][2042.03.11.07][sample.cpp:42]: Error: Diagnostic from source
+[01:02:10][unknown_context]: Error: Unsupported header

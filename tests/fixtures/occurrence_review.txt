@@ -1,0 +1,8 @@
+[08:00:01][no_game_date]: Error: "Unexpected token: context_type" in file: "common/scripted_guis/alpha.txt" near line: 2
+[08:00:02][no_game_date]: Error: "Unexpected token: context_type" in file: "common/scripted_guis/beta.txt" near line: 3
+[08:00:03][no_game_date]: Error: "Unexpected token: context_type" in file: "common/scripted_guis/beta.txt" near line: 3
+[08:00:04][E][localize.cpp:71]: Localisation key collision in file: "localisation/demo_l_english.yml" line: 2
+[08:00:05][E][effect.cpp:99]: Error: Unknown effect
+[08:00:06][no_game_date]: Error: Missing file: "events/absent.txt" line: 7
+[08:00:07][no_game_date]: Error: Script error in file: "common/scripted_guis/beta.txt" line: 18
+[08:00:08][no_game_date]: Error: Duplicate focus ID: QA_FOCUS in file: "common/national_focus/tree.txt" line: 1

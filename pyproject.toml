@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "operation-iron-forge"
+version = "0.1.16b1"
+readme = "README.md"
+license = "MIT"
+authors = [{name = "ROTWORKS Software"}]
+description = "Windows toolkit for Hearts of Iron IV log analysis, focus trees and reviewed mod repairs"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+desktop = ["PySide6-Essentials>=6.10,<7", "Pillow>=11,<13"]
+bundle = ["PyInstaller>=6.16,<7"]
+
+[project.scripts]
+ironforge = "ironforge.cli:main"
+
+[project.gui-scripts]
+rotworks = "ironforge.desktop:main"
+
+[tool.setuptools]
+packages = ["ironforge"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

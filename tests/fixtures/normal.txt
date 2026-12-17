@@ -1,0 +1,4 @@
+[09:10:11][1936.01.01.12][effect.cpp:214]: Error: Unknown effect forge_demo in file: common/ideas/forge_demo.txt line: 18
+[09:10:12][W][localize.cpp:31]: Missing localisation key FORGE_SAMPLE
+[09:11:15][1937.03.01.09][effect.cpp:214]: Error: Unknown effect forge_demo in file: common/ideas/forge_demo.txt line: 18
+[09:11:16][gfx.cpp:42]: Could not find texture forge_sample.dds

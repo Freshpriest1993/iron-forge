@@ -1,0 +1,4 @@
+# Beta
+# before
+context_type = BETA
+# after

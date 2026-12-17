@@ -1,0 +1,18 @@
+focus_tree = {
+    id = harbor_demo
+    focus = { id = HBR_chart x = 2 y = 0 }
+    focus = {
+        id = HBR_docks
+        prerequisite = { focus = HBR_chart }
+        x = -1
+        y = 1
+        relative_position_id = HBR_chart
+    }
+    focus = { id = HBR_rail prerequisite = { focus = HBR_chart } x = 3 y = 1 }
+    focus = {
+        id = HBR_trade
+        prerequisite = { focus = HBR_docks focus = HBR_rail }
+        x = 2 y = 2
+    }
+    focus = { id = HBR_light prerequisite = { focus = HBR_missing } x = 4 y = 2 }
+}
